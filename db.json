@@ -1,0 +1,113 @@
+{
+  "musiclist": [
+    {
+      "id": "1",
+      "title": "Nơi Này Có Anh",
+      "artist": "Sơn Tùng M-TP",
+      "composer": "Sơn Tùng M-TP",
+      "duration": "04:20",
+      "likeCount": "1500000",
+      "status": "Lưu trữ"
+    },
+    {
+      "id": "2",
+      "title": "Chìm Sâu",
+      "artist": "RPT MCK",
+      "composer": "RPT MCK",
+      "duration": "02:45",
+      "likeCount": "850000",
+      "status": "Lưu trữ"
+    },
+    {
+      "id": "3",
+      "title": "Bản Nhạc Demo Số 1",
+      "artist": "Vũ.",
+      "composer": "Thái Vũ",
+      "duration": "03:10",
+      "likeCount": "15",
+      "status": "Lưu trữ"
+    },
+    {
+      "id": "4",
+      "title": "Waiting For You",
+      "artist": "MONO",
+      "composer": "Onionn",
+      "duration": "04:25",
+      "likeCount": "2000000",
+      "status": "Công khai"
+    },
+    {
+      "id": "5",
+      "title": "See Tình",
+      "artist": "Hoàng Thùy Linh",
+      "composer": "DTAP",
+      "duration": "03:05",
+      "likeCount": "3500000",
+      "status": "Công khai"
+    },
+    {
+      "id": "6",
+      "title": "Có Chàng Trai Viết Lên Cây",
+      "artist": "Phan Mạnh Quỳnh",
+      "composer": "Phan Mạnh Quỳnh",
+      "duration": "05:02",
+      "likeCount": "1200000",
+      "status": "Công khai"
+    },
+    {
+      "id": "7",
+      "title": "Anh Nhà Ở Đâu Thế",
+      "artist": "AMEE",
+      "composer": "LyLy",
+      "duration": "03:38",
+      "likeCount": "950000",
+      "status": "Công khai"
+    },
+    {
+      "id": "8",
+      "title": "Lối Nhỏ",
+      "artist": "Đen Vâu",
+      "composer": "Đen Vâu",
+      "duration": "04:22",
+      "likeCount": "2500000",
+      "status": "Công khai"
+    },
+    {
+      "id": "9",
+      "title": "Ngày Đầu Tiên",
+      "artist": "Đức Phúc",
+      "composer": "Khắc Hưng",
+      "duration": "03:30",
+      "likeCount": "1800000",
+      "status": "Lưu trữ"
+    },
+    {
+      "id": "10",
+      "title": "Thích Em Hơi Nhiều",
+      "artist": "Wren Evans",
+      "composer": "Wren Evans",
+      "duration": "03:15",
+      "likeCount": "700000",
+      "status": "Công khai"
+    },
+    {
+      "id": "11",
+      "title": "Muộn Rồi Mà Sao Còn",
+      "artist": "Sơn Tùng M-TP",
+      "composer": "Sơn Tùng M-TP",
+      "duration": "04:35",
+      "likeCount": "4000000",
+      "status": "Lưu trữ"
+    },
+    {
+      "id": "12",
+      "title": "Dự Án Âm Nhạc Tương Lai",
+      "artist": "Ca Sĩ Ẩn Danh",
+      "composer": "Nhạc Sĩ Indie",
+      "duration": "03:45",
+      "likeCount": "0",
+      "status": "Lưu trữ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
